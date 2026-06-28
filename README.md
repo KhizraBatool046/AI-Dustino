@@ -1,4 +1,4 @@
-#  AI Dustino – Portable Vacuum Cleaning Robot
+#  AI Dustino
 
 ## Project Overview
 
